@@ -33,10 +33,11 @@
 
 | CATEGORY | ARSENAL |
 |:--|:--|
-| **Core language** | ![Java](https://img.shields.io/badge/Java-1B2A1F?style=flat-square&logo=openjdk&logoColor=00FF9C) |
-| **Web** | ![TypeScript](https://img.shields.io/badge/TypeScript-1B2A1F?style=flat-square&logo=typescript&logoColor=00FF9C) ![React](https://img.shields.io/badge/React-1B2A1F?style=flat-square&logo=react&logoColor=00FF9C) ![Node.js](https://img.shields.io/badge/Node.js-1B2A1F?style=flat-square&logo=nodedotjs&logoColor=00FF9C) |
-| **Data** | ![SQL](https://img.shields.io/badge/SQL-1B2A1F?style=flat-square&logo=mysql&logoColor=00FF9C) |
-| **Version control** | ![Git](https://img.shields.io/badge/Git-1B2A1F?style=flat-square&logo=git&logoColor=00FF9C) ![GitHub](https://img.shields.io/badge/GitHub-1B2A1F?style=flat-square&logo=github&logoColor=00FF9C) |
+| **Core language** | ![Java](https://skillicons.dev/icons?i=java&theme=dark) |
+| **Web** | ![Web](https://skillicons.dev/icons?i=ts,react,nodejs&theme=dark) |
+| **Data** | ![SQL](https://skillicons.dev/icons?i=mysql&theme=dark) |
+| **Version control** | ![Git](https://skillicons.dev/icons?i=git,github&theme=dark) |
+| **Tools** | ![Tools](https://skillicons.dev/icons?i=vscode,idea,linux&theme=dark) |
 | **CS fundamentals** | ![Big O](https://img.shields.io/badge/Big_O-4B5320?style=flat-square) ![Algorithms](https://img.shields.io/badge/Algorithms-4B5320?style=flat-square) ![Data Structures](https://img.shields.io/badge/Data_Structures-4B5320?style=flat-square) ![Digital Systems](https://img.shields.io/badge/Digital_Systems-4B5320?style=flat-square) |
 | **Support** | ![Troubleshooting](https://img.shields.io/badge/Troubleshooting-4B5320?style=flat-square) ![Hardware](https://img.shields.io/badge/Hardware_%26_Mobile-4B5320?style=flat-square) ![E-mail Admin](https://img.shields.io/badge/E--mail_Admin-4B5320?style=flat-square) |
 
