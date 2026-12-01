@@ -87,9 +87,11 @@
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-leonardolahn-1B2A1F?style=for-the-badge&logo=github&logoColor=00FF9C)](https://github.com/leonardolahn)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Leonardo_Lahn-1B2A1F?style=for-the-badge&logo=linkedin&logoColor=00FF9C)](https://www.linkedin.com/in/leonardo-lahn-fernandes-34745337a/)
-[![Email](https://img.shields.io/badge/E--mail-Contact-1B2A1F?style=for-the-badge&logo=gmail&logoColor=00FF9C)](https://mail.google.com/mail/u/0/#inbox?compose=GTvVlcRzBxrrPCHqfQKrPBznqFvDvFNxfZRrHDWnLxlfmcFNmJrNxHskFMXQxSNLxBZPJdXDgRCJC)
+<a href="https://github.com/leonardolahn"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/leonardo-lahn-fernandes-34745337a/"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" /></a>
+&nbsp;
+<a href="mailto:SEU_EMAIL@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="E-mail" /></a>
 
 <br>
 
