@@ -91,10 +91,12 @@
 &nbsp;
 <a href="https://www.linkedin.com/in/leonardo-lahn-fernandes-34745337a/"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" /></a>
 &nbsp;
-<a href="https://mail.google.com/mail/u/0/#inbox?compose=CllgCJNrcmgtcktvJPWQLSqmqmxHrTSLXKXwXTGCzJRQZtWCpsfnJqBPbRwxwlZvVwrqbwQjxPg"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="E-mail" /></a>
+<a href="https://mail.google.com/mail/u/0/#inbox?compose=GTvVlcRzBxrrPCHqfQKrPBznqFvDvFNxfZRrHDWnLxlfmcFNmJrNxHskFMXQxSNLxBZPJdXDgRCJC"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="E-mail" /></a>
 
 <br>
 
 `// END OF TRANSMISSION`
+
+</div>
 
 </div>
